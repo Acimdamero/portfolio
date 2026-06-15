@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "title": "Acim Damero — Portofolio",
+    "description": "Pengembang full-stack & Azubi Hotelfachmann. Proyek dalam pengembangan web, otomasi, dan alat data."
+  },
+  "nav": {
+    "home": "Beranda",
+    "about": "Tentang",
+    "projects": "Proyek",
+    "contact": "Kontak"
+  },
+  "hero": {
+    "greeting": "Halo, saya",
+    "name": "Acim Damero",
+    "role": "Developer · Azubi Hotelfachmann · Indonesia → Jerman",
+    "subtitle": "Saya membangun pengalaman web, alat otomasi, dan pipeline data — dari undangan pernikahan Three.js hingga scraper Ausbildung untuk pasar kerja Jerman.",
+    "ctaProjects": "Lihat Proyek",
+    "ctaContact": "Hubungi Saya",
+    "ctaGithub": "Profil GitHub"
+  },
+  "about": {
+    "title": "Tentang Saya",
+    "p1": "Saya developer Indonesia yang berbasis di Jerman, menempuh pelatihan kejuruan sebagai Hotelfachmann (manajemen hotel) sambil membangun proyek software nyata.",
+    "p2": "Pekerjaan saya mencakup desain web interaktif, otomasi Python, alat berbasis browser, dan bot Telegram — selalu fokus menyelesaikan masalah praktis untuk pengguna nyata.",
+    "p3": "Bahasa yang saya gunakan sehari-hari: Indonesia, Inggris, dan Jerman.",
+    "skillsTitle": "Tech Stack",
+    "skills": ["TypeScript", "Next.js", "Python", "HTML/CSS/JS", "Three.js", "Playwright", "Bot Telegram", "Supabase", "Git & GitHub"]
+  },
+  "projects": {
+    "title": "Proyek",
+    "subtitle": "Proyek nyata yang saya bangun dan rilis — dari tugas sekolah hingga alat produksi.",
+    "viewAll": "Lihat Semua Proyek",
+    "viewProject": "Lihat Detail",
+    "liveDemo": "Demo Langsung",
+    "sourceCode": "Kode Sumber",
+    "techStack": "Tech Stack",
+    "highlights": "Sorotan",
+    "preview": "Pratinjau Langsung",
+    "previewFallback": "Pratinjau tidak tersedia — buka demo langsung",
+    "featured": "Unggulan",
+    "noPreview": "Tidak ada pratinjau langsung untuk proyek ini.",
+    "backToProjects": "Kembali ke Proyek"
+  },
+  "github": {
+    "title": "GitHub",
+    "subtitle": "Repositori open source dan kontribusi",
+    "viewProfile": "Lihat Profil GitHub",
+    "repos": "Repositori Publik"
+  },
+  "contact": {
+    "title": "Kontak",
+    "subtitle": "Tertarik berkolaborasi atau punya pertanyaan? Hubungi saya via GitHub.",
+    "github": "GitHub",
+    "githubDesc": "Cara terbaik menghubungi saya — buka issue atau diskusi di repo mana pun.",
+    "email": "Email",
+    "emailDesc": "Tersedia atas permintaan via GitHub."
+  },
+  "footer": {
+    "builtWith": "Dibangun dengan Next.js, Tailwind CSS & next-intl",
+    "rights": "Hak cipta dilindungi."
+  },
+  "theme": {
+    "light": "Terang",
+    "dark": "Gelap",
+    "toggle": "Ganti tema"
+  }
+}

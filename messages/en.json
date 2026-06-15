@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "title": "Acim Damero — Portfolio",
+    "description": "Full-stack developer & Azubi Hotelfachmann. Projects in web development, automation, and data tools."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hello, I'm",
+    "name": "Acim Damero",
+    "role": "Developer · Azubi Hotelfachmann · Indonesia → Germany",
+    "subtitle": "I build web experiences, automation tools, and data pipelines — from wedding invitations with Three.js to apprenticeship scrapers for the German job market.",
+    "ctaProjects": "View Projects",
+    "ctaContact": "Get in Touch",
+    "ctaGithub": "GitHub Profile"
+  },
+  "about": {
+    "title": "About Me",
+    "p1": "I'm an Indonesian developer based in Germany, pursuing vocational training as a Hotelfachmann (hotel management) while building real software projects on the side.",
+    "p2": "My work spans interactive web design, Python automation, browser-based tools, and Telegram bots — always focused on solving practical problems for real users.",
+    "p3": "Languages I work in daily: Indonesian, English, and German.",
+    "skillsTitle": "Tech Stack",
+    "skills": ["TypeScript", "Next.js", "Python", "HTML/CSS/JS", "Three.js", "Playwright", "Telegram Bots", "Supabase", "Git & GitHub"]
+  },
+  "projects": {
+    "title": "Projects",
+    "subtitle": "Real projects I've built and shipped — from school assignments to production tools.",
+    "viewAll": "View All Projects",
+    "viewProject": "View Details",
+    "liveDemo": "Live Demo",
+    "sourceCode": "Source Code",
+    "techStack": "Tech Stack",
+    "highlights": "Highlights",
+    "preview": "Live Preview",
+    "previewFallback": "Preview unavailable — open live demo",
+    "featured": "Featured",
+    "noPreview": "No live preview available for this project.",
+    "backToProjects": "Back to Projects"
+  },
+  "github": {
+    "title": "GitHub",
+    "subtitle": "Open source repositories and contributions",
+    "viewProfile": "View GitHub Profile",
+    "repos": "Public Repositories"
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Interested in collaborating or have a question? Reach out via GitHub.",
+    "github": "GitHub",
+    "githubDesc": "Best way to reach me — open an issue or discussion on any repo.",
+    "email": "Email",
+    "emailDesc": "Available on request via GitHub."
+  },
+  "footer": {
+    "builtWith": "Built with Next.js, Tailwind CSS & next-intl",
+    "rights": "All rights reserved."
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "toggle": "Toggle theme"
+  }
+}

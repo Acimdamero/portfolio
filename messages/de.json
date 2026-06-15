@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "title": "Acim Damero — Portfolio",
+    "description": "Full-Stack-Entwickler & Hotelfachmann-Azubi. Projekte in Webentwicklung, Automatisierung und Datentools."
+  },
+  "nav": {
+    "home": "Start",
+    "about": "Über mich",
+    "projects": "Projekte",
+    "contact": "Kontakt"
+  },
+  "hero": {
+    "greeting": "Hallo, ich bin",
+    "name": "Acim Damero",
+    "role": "Entwickler · Hotelfachmann-Azubi · Indonesien → Deutschland",
+    "subtitle": "Ich entwickle Web-Erlebnisse, Automatisierungstools und Datenpipelines — von Hochzeitseinladungen mit Three.js bis zu Ausbildungs-Scrapern für den deutschen Arbeitsmarkt.",
+    "ctaProjects": "Projekte ansehen",
+    "ctaContact": "Kontakt aufnehmen",
+    "ctaGithub": "GitHub-Profil"
+  },
+  "about": {
+    "title": "Über mich",
+    "p1": "Ich bin ein indonesischer Entwickler in Deutschland, absolviere die Berufsausbildung zum Hotelfachmann und entwickle nebenbei echte Softwareprojekte.",
+    "p2": "Meine Arbeit umfasst interaktives Webdesign, Python-Automatisierung, browserbasierte Tools und Telegram-Bots — immer mit Fokus auf praktische Lösungen für echte Nutzer.",
+    "p3": "Sprachen, die ich täglich verwende: Indonesisch, Englisch und Deutsch.",
+    "skillsTitle": "Tech Stack",
+    "skills": ["TypeScript", "Next.js", "Python", "HTML/CSS/JS", "Three.js", "Playwright", "Telegram-Bots", "Supabase", "Git & GitHub"]
+  },
+  "projects": {
+    "title": "Projekte",
+    "subtitle": "Echte Projekte, die ich gebaut und veröffentlicht habe — von Schulaufgaben bis Produktionstools.",
+    "viewAll": "Alle Projekte ansehen",
+    "viewProject": "Details ansehen",
+    "liveDemo": "Live-Demo",
+    "sourceCode": "Quellcode",
+    "techStack": "Tech Stack",
+    "highlights": "Highlights",
+    "preview": "Live-Vorschau",
+    "previewFallback": "Vorschau nicht verfügbar — Live-Demo öffnen",
+    "featured": "Empfohlen",
+    "noPreview": "Keine Live-Vorschau für dieses Projekt verfügbar.",
+    "backToProjects": "Zurück zu Projekten"
+  },
+  "github": {
+    "title": "GitHub",
+    "subtitle": "Open-Source-Repositories und Beiträge",
+    "viewProfile": "GitHub-Profil ansehen",
+    "repos": "Öffentliche Repositories"
+  },
+  "contact": {
+    "title": "Kontakt",
+    "subtitle": "Interesse an Zusammenarbeit oder eine Frage? Kontaktieren Sie mich über GitHub.",
+    "github": "GitHub",
+    "githubDesc": "Der beste Weg, mich zu erreichen — öffnen Sie ein Issue oder eine Diskussion in einem Repo.",
+    "email": "E-Mail",
+    "emailDesc": "Auf Anfrage über GitHub verfügbar."
+  },
+  "footer": {
+    "builtWith": "Erstellt mit Next.js, Tailwind CSS & next-intl",
+    "rights": "Alle Rechte vorbehalten."
+  },
+  "theme": {
+    "light": "Hell",
+    "dark": "Dunkel",
+    "toggle": "Theme wechseln"
+  }
+}
