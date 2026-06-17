@@ -21,6 +21,7 @@ export type Project = {
 
 export const GITHUB_USERNAME = "Acimdamero";
 export const GITHUB_PROFILE_URL = `https://github.com/${GITHUB_USERNAME}`;
+export const CONTACT_EMAIL = "acim.agwen@gmail.com";
 
 export const projects: Project[] = [
   {
@@ -40,7 +41,7 @@ export const projects: Project[] = [
       id: "Platform intelijen Python yang mengambil data dari 15+ portal kerja Jerman untuk Ausbildung Fachinformatiker/in Anwendungsentwicklung (FI-AE). Mendeduplikasi lowongan, melacak 6.850+ posisi unik dari 3.895+ perusahaan, dan menghasilkan draft Bewerbung personal. Dilengkapi dashboard GitHub Pages.",
       de: "Eine Python-Intelligence-Plattform, die 15+ deutsche Jobportale nach Ausbildungsplätzen für Fachinformatiker/in Anwendungsentwicklung (FI-AE) durchsucht. Dedupliziert Angebote, verfolgt 6.850+ einzigartige Stellen von 3.895+ Unternehmen und erstellt personalisierte Bewerbungsentwürfe. Mit GitHub-Pages-Dashboard.",
     },
-    techStack: ["Python", "BeautifulSoup", "Pandas", "GitHub Pages", "HTML/CSS"],
+    techStack: ["Python", "Playwright", "requests", "PyYAML", "GitHub Pages", "GitHub Actions"],
     githubUrl: "https://github.com/Acimdamero/ausbildung-scraper",
     liveUrl: "https://acimdamero.github.io/ausbildung-scraper/",
     previewUrl: "https://acimdamero.github.io/ausbildung-scraper/",
