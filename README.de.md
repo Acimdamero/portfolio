@@ -46,6 +46,14 @@ npm start
 
 Deploy auf [Vercel](https://vercel.com) für Zero-Config-Hosting.
 
+### Vercel-Projekt
+
+- **Projektname (Slug):** `acimdamero-portofolio`
+- **Produktions-URL:** [https://portfolio-bay-one-55.vercel.app](https://portfolio-bay-one-55.vercel.app)
+- **Standardsprache:** `/` leitet zu `/de` weiter
+
+Die `*.vercel.app`-Subdomain wird beim ersten Deploy vergeben und **ändert sich nicht**, wenn das Projekt umbenannt wird. Für eine eigene Domain (z. B. `acimdamero.dev`) eine [Custom Domain](https://vercel.com/docs/projects/domains) in den Projekteinstellungen hinzufügen.
+
 ## Dokumentierte Projekte
 
 1. **AusbildungHunter Intelligence** — Deutscher Ausbildungs-Scraper

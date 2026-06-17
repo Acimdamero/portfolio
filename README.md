@@ -65,6 +65,14 @@ npm start
 
 Deploy to [Vercel](https://vercel.com) for zero-config hosting.
 
+### Vercel project
+
+- **Project name (slug):** `acimdamero-portofolio` — matches `package.json` `name`
+- **Production URL:** [https://portfolio-bay-one-55.vercel.app](https://portfolio-bay-one-55.vercel.app)
+- **Default locale:** `/` redirects to `/de`
+
+The `*.vercel.app` subdomain slug is assigned at first deploy and **does not change** when you rename the project in the Vercel dashboard or CLI. To use a branded URL (e.g. `acimdamero.dev`), add a [custom domain](https://vercel.com/docs/projects/domains) in project settings.
+
 ## Documented Projects
 
 1. **AusbildungHunter Intelligence** — German apprenticeship scraper

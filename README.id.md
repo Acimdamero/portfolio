@@ -46,6 +46,14 @@ npm start
 
 Deploy ke [Vercel](https://vercel.com) untuk hosting tanpa konfigurasi.
 
+### Proyek Vercel
+
+- **Nama proyek (slug):** `acimdamero-portofolio`
+- **URL produksi:** [https://portfolio-bay-one-55.vercel.app](https://portfolio-bay-one-55.vercel.app)
+- **Locale default:** `/` mengarahkan ke `/de`
+
+Subdomain `*.vercel.app` ditetapkan saat deploy pertama dan **tidak berubah** saat proyek diganti nama. Untuk URL bermerek (mis. `acimdamero.dev`), tambahkan [custom domain](https://vercel.com/docs/projects/domains) di pengaturan proyek.
+
 ## Proyek Terdokumentasi
 
 1. **AusbildungHunter Intelligence** — Scraper lowongan Ausbildung Jerman
