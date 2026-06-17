@@ -1,8 +1,8 @@
 {
   "meta": {
-    "title": "Acimdamero Portfolio",
-    "titleTemplate": "%s | Acimdamero Portfolio",
-    "siteName": "Acimdamero Portfolio",
+    "title": "AcimDamero Portofolio",
+    "titleTemplate": "%s | AcimDamero Portofolio",
+    "siteName": "AcimDamero Portofolio",
     "description": "Full-Stack-Entwickler & Hotelfachmann-Azubi. Projekte in Webentwicklung, Automatisierung und Datentools."
   },
   "nav": {
@@ -10,7 +10,7 @@
     "about": "Über mich",
     "projects": "Projekte",
     "contact": "Kontakt",
-    "brand": "Acimdamero Portfolio",
+    "brand": "AcimDamero Portofolio",
     "languageSwitcher": "Sprache",
     "switchToEnglish": "Zu Englisch wechseln",
     "switchToIndonesian": "Zu Indonesisch wechseln",
@@ -56,11 +56,11 @@
   },
   "contact": {
     "title": "Kontakt",
-    "subtitle": "Interesse an Zusammenarbeit oder eine Frage? Kontaktieren Sie mich über GitHub.",
+    "subtitle": "Interesse an Zusammenarbeit oder eine Frage? Kontaktieren Sie mich über GitHub oder E-Mail.",
     "github": "GitHub",
     "githubDesc": "Der beste Weg, mich zu erreichen — öffnen Sie ein Issue oder eine Diskussion in einem Repo.",
     "email": "E-Mail",
-    "emailDesc": "Auf Anfrage über GitHub verfügbar."
+    "emailDesc": "Schreiben Sie mir eine E-Mail"
   },
   "footer": {
     "builtWith": "Erstellt mit Next.js, Tailwind CSS & next-intl",

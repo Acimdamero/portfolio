@@ -1,8 +1,8 @@
 {
   "meta": {
-    "title": "Acimdamero Portofolio",
-    "titleTemplate": "%s | Acimdamero Portofolio",
-    "siteName": "Acimdamero Portofolio",
+    "title": "AcimDamero Portofolio",
+    "titleTemplate": "%s | AcimDamero Portofolio",
+    "siteName": "AcimDamero Portofolio",
     "description": "Pengembang full-stack & Azubi Hotelfachmann. Proyek dalam pengembangan web, otomasi, dan alat data."
   },
   "nav": {
@@ -10,7 +10,7 @@
     "about": "Tentang",
     "projects": "Proyek",
     "contact": "Kontak",
-    "brand": "Acimdamero Portofolio",
+    "brand": "AcimDamero Portofolio",
     "languageSwitcher": "Bahasa",
     "switchToEnglish": "Ganti ke Bahasa Inggris",
     "switchToIndonesian": "Ganti ke Bahasa Indonesia",
@@ -56,11 +56,11 @@
   },
   "contact": {
     "title": "Kontak",
-    "subtitle": "Tertarik berkolaborasi atau punya pertanyaan? Hubungi saya via GitHub.",
+    "subtitle": "Tertarik berkolaborasi atau punya pertanyaan? Hubungi saya via GitHub atau email.",
     "github": "GitHub",
     "githubDesc": "Cara terbaik menghubungi saya — buka issue atau diskusi di repo mana pun.",
     "email": "Email",
-    "emailDesc": "Tersedia atas permintaan via GitHub."
+    "emailDesc": "Kirim email"
   },
   "footer": {
     "builtWith": "Dibangun dengan Next.js, Tailwind CSS & next-intl",

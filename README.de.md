@@ -1,4 +1,4 @@
-# Acim Damero — Portfolio
+# AcimDamero Portofolio
 
 Professionelle mehrsprachige Portfolio-Website mit echten Softwareprojekten.
 
@@ -25,7 +25,7 @@ npm install
 npm run dev
 ```
 
-Öffnen Sie [http://localhost:3000](http://localhost:3000) — Weiterleitung zu `/de` oder `/en`.
+Öffnen Sie [http://localhost:3000](http://localhost:3000) — Weiterleitung zu `/de` (Standard).
 
 ### Verfügbare Locales
 

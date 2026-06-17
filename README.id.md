@@ -1,4 +1,4 @@
-# Acim Damero — Portofolio
+# AcimDamero Portofolio
 
 Website portofolio profesional multibahasa yang menampilkan proyek software nyata.
 
@@ -25,7 +25,7 @@ npm install
 npm run dev
 ```
 
-Buka [http://localhost:3000](http://localhost:3000) — akan diarahkan ke `/id` atau `/en`.
+Buka [http://localhost:3000](http://localhost:3000) — akan diarahkan ke `/de` (bahasa default).
 
 ### Locale tersedia
 

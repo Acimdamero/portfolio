@@ -36,7 +36,7 @@ export function LanguageSwitcher() {
           aria-label={t(ariaLabelKeys[loc])}
           aria-current={locale === loc ? "true" : undefined}
           title={t(ariaLabelKeys[loc])}
-          className={`rounded-md px-2 py-1 text-base leading-none transition ${
+          className={`rounded-md px-1.5 py-1 text-sm leading-none transition sm:px-2 sm:text-base ${
             locale === loc
               ? "bg-zinc-900 ring-1 ring-zinc-900 dark:bg-zinc-100 dark:ring-zinc-100"
               : "opacity-60 hover:opacity-100"

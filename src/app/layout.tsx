@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Acimdamero Portfolio",
+  title: "AcimDamero Portofolio",
   description: "Developer portfolio — web, automation, and data projects.",
 };
 
