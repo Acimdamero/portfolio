@@ -19,8 +19,18 @@ export async function generateMetadata({ params }: Props) {
   const t = await getTranslations({ locale, namespace: "meta" });
 
   return {
-    title: t("title"),
+    title: {
+      default: t("title"),
+      template: t("titleTemplate"),
+    },
     description: t("description"),
+    openGraph: {
+      siteName: t("siteName"),
+      title: t("title"),
+      description: t("description"),
+      type: "website",
+      locale,
+    },
   };
 }
 

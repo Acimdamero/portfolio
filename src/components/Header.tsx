@@ -22,9 +22,10 @@ export function Header() {
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-4 sm:px-6">
         <Link
           href="/"
-          className="text-lg font-semibold tracking-tight text-zinc-900 dark:text-zinc-50"
+          className="text-base font-semibold tracking-tight text-zinc-900 sm:text-lg dark:text-zinc-50"
         >
-          AD<span className="text-teal-600 dark:text-teal-400">.</span>
+          {t("brand")}
+          <span className="text-teal-600 dark:text-teal-400">.</span>
         </Link>
 
         <nav className="hidden items-center gap-8 md:flex">

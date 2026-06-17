@@ -1,13 +1,20 @@
 {
   "meta": {
-    "title": "Acim Damero — Portofolio",
+    "title": "Acimdamero Portofolio",
+    "titleTemplate": "%s | Acimdamero Portofolio",
+    "siteName": "Acimdamero Portofolio",
     "description": "Pengembang full-stack & Azubi Hotelfachmann. Proyek dalam pengembangan web, otomasi, dan alat data."
   },
   "nav": {
     "home": "Beranda",
     "about": "Tentang",
     "projects": "Proyek",
-    "contact": "Kontak"
+    "contact": "Kontak",
+    "brand": "Acimdamero Portofolio",
+    "languageSwitcher": "Bahasa",
+    "switchToEnglish": "Ganti ke Bahasa Inggris",
+    "switchToIndonesian": "Ganti ke Bahasa Indonesia",
+    "switchToGerman": "Ganti ke Bahasa Jerman"
   },
   "hero": {
     "greeting": "Halo, saya",

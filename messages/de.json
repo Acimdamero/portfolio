@@ -1,13 +1,20 @@
 {
   "meta": {
-    "title": "Acim Damero — Portfolio",
+    "title": "Acimdamero Portfolio",
+    "titleTemplate": "%s | Acimdamero Portfolio",
+    "siteName": "Acimdamero Portfolio",
     "description": "Full-Stack-Entwickler & Hotelfachmann-Azubi. Projekte in Webentwicklung, Automatisierung und Datentools."
   },
   "nav": {
     "home": "Start",
     "about": "Über mich",
     "projects": "Projekte",
-    "contact": "Kontakt"
+    "contact": "Kontakt",
+    "brand": "Acimdamero Portfolio",
+    "languageSwitcher": "Sprache",
+    "switchToEnglish": "Zu Englisch wechseln",
+    "switchToIndonesian": "Zu Indonesisch wechseln",
+    "switchToGerman": "Zu Deutsch wechseln"
   },
   "hero": {
     "greeting": "Hallo, ich bin",

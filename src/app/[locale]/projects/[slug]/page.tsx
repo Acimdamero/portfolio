@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: Props) {
   const title = getLocalized(project.title, locale as Locale);
   const description = getLocalized(project.shortDescription, locale as Locale);
 
-  return { title: `${title} — Acim Damero`, description };
+  return { title, description };
 }
 
 export default async function ProjectDetailPage({ params }: Props) {
